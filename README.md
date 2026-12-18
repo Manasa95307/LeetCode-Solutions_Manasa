@@ -12,10 +12,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Design
 |  |
 | ------- |
+| [0341-flatten-nested-list-iterator](https://github.com/Manasa95307/LeetCode-Solutions_Manasa/tree/master/0341-flatten-nested-list-iterator) |
 | [0622-design-circular-queue](https://github.com/Manasa95307/LeetCode-Solutions_Manasa/tree/master/0622-design-circular-queue) |
 ## Queue
 |  |
 | ------- |
+| [0341-flatten-nested-list-iterator](https://github.com/Manasa95307/LeetCode-Solutions_Manasa/tree/master/0341-flatten-nested-list-iterator) |
 | [0387-first-unique-character-in-a-string](https://github.com/Manasa95307/LeetCode-Solutions_Manasa/tree/master/0387-first-unique-character-in-a-string) |
 | [0622-design-circular-queue](https://github.com/Manasa95307/LeetCode-Solutions_Manasa/tree/master/0622-design-circular-queue) |
 ## Hash Table
@@ -30,4 +32,20 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0387-first-unique-character-in-a-string](https://github.com/Manasa95307/LeetCode-Solutions_Manasa/tree/master/0387-first-unique-character-in-a-string) |
+## Stack
+|  |
+| ------- |
+| [0341-flatten-nested-list-iterator](https://github.com/Manasa95307/LeetCode-Solutions_Manasa/tree/master/0341-flatten-nested-list-iterator) |
+## Tree
+|  |
+| ------- |
+| [0341-flatten-nested-list-iterator](https://github.com/Manasa95307/LeetCode-Solutions_Manasa/tree/master/0341-flatten-nested-list-iterator) |
+## Depth-First Search
+|  |
+| ------- |
+| [0341-flatten-nested-list-iterator](https://github.com/Manasa95307/LeetCode-Solutions_Manasa/tree/master/0341-flatten-nested-list-iterator) |
+## Iterator
+|  |
+| ------- |
+| [0341-flatten-nested-list-iterator](https://github.com/Manasa95307/LeetCode-Solutions_Manasa/tree/master/0341-flatten-nested-list-iterator) |
 <!---LeetCode Topics End-->
