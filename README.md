@@ -6,6 +6,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0622-design-circular-queue](https://github.com/Manasa95307/LeetCode-Solutions_Manasa/tree/master/0622-design-circular-queue) |
 | [0682-baseball-game](https://github.com/Manasa95307/LeetCode-Solutions_Manasa/tree/master/0682-baseball-game) |
+| [1475-final-prices-with-a-special-discount-in-a-shop](https://github.com/Manasa95307/LeetCode-Solutions_Manasa/tree/master/1475-final-prices-with-a-special-discount-in-a-shop) |
 ## Linked List
 |  |
 | ------- |
@@ -38,6 +39,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0341-flatten-nested-list-iterator](https://github.com/Manasa95307/LeetCode-Solutions_Manasa/tree/master/0341-flatten-nested-list-iterator) |
 | [0682-baseball-game](https://github.com/Manasa95307/LeetCode-Solutions_Manasa/tree/master/0682-baseball-game) |
+| [1475-final-prices-with-a-special-discount-in-a-shop](https://github.com/Manasa95307/LeetCode-Solutions_Manasa/tree/master/1475-final-prices-with-a-special-discount-in-a-shop) |
 ## Tree
 |  |
 | ------- |
@@ -54,4 +56,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0682-baseball-game](https://github.com/Manasa95307/LeetCode-Solutions_Manasa/tree/master/0682-baseball-game) |
+## Monotonic Stack
+|  |
+| ------- |
+| [1475-final-prices-with-a-special-discount-in-a-shop](https://github.com/Manasa95307/LeetCode-Solutions_Manasa/tree/master/1475-final-prices-with-a-special-discount-in-a-shop) |
 <!---LeetCode Topics End-->
