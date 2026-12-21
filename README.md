@@ -11,6 +11,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0021-merge-two-sorted-lists](https://github.com/Manasa95307/LeetCode-Solutions_Manasa/tree/master/0021-merge-two-sorted-lists) |
+| [0083-remove-duplicates-from-sorted-list](https://github.com/Manasa95307/LeetCode-Solutions_Manasa/tree/master/0083-remove-duplicates-from-sorted-list) |
 | [0622-design-circular-queue](https://github.com/Manasa95307/LeetCode-Solutions_Manasa/tree/master/0622-design-circular-queue) |
 ## Design
 |  |
