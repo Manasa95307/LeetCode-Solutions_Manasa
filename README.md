@@ -10,6 +10,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Linked List
 |  |
 | ------- |
+| [0021-merge-two-sorted-lists](https://github.com/Manasa95307/LeetCode-Solutions_Manasa/tree/master/0021-merge-two-sorted-lists) |
 | [0622-design-circular-queue](https://github.com/Manasa95307/LeetCode-Solutions_Manasa/tree/master/0622-design-circular-queue) |
 ## Design
 |  |
@@ -60,4 +61,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1475-final-prices-with-a-special-discount-in-a-shop](https://github.com/Manasa95307/LeetCode-Solutions_Manasa/tree/master/1475-final-prices-with-a-special-discount-in-a-shop) |
+## Recursion
+|  |
+| ------- |
+| [0021-merge-two-sorted-lists](https://github.com/Manasa95307/LeetCode-Solutions_Manasa/tree/master/0021-merge-two-sorted-lists) |
 <!---LeetCode Topics End-->
