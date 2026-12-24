@@ -15,6 +15,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0147-insertion-sort-list](https://github.com/Manasa95307/LeetCode-Solutions_Manasa/tree/master/0147-insertion-sort-list) |
 | [0328-odd-even-linked-list](https://github.com/Manasa95307/LeetCode-Solutions_Manasa/tree/master/0328-odd-even-linked-list) |
 | [0622-design-circular-queue](https://github.com/Manasa95307/LeetCode-Solutions_Manasa/tree/master/0622-design-circular-queue) |
+| [2130-maximum-twin-sum-of-a-linked-list](https://github.com/Manasa95307/LeetCode-Solutions_Manasa/tree/master/2130-maximum-twin-sum-of-a-linked-list) |
 ## Design
 |  |
 | ------- |
@@ -44,6 +45,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0341-flatten-nested-list-iterator](https://github.com/Manasa95307/LeetCode-Solutions_Manasa/tree/master/0341-flatten-nested-list-iterator) |
 | [0682-baseball-game](https://github.com/Manasa95307/LeetCode-Solutions_Manasa/tree/master/0682-baseball-game) |
 | [1475-final-prices-with-a-special-discount-in-a-shop](https://github.com/Manasa95307/LeetCode-Solutions_Manasa/tree/master/1475-final-prices-with-a-special-discount-in-a-shop) |
+| [2130-maximum-twin-sum-of-a-linked-list](https://github.com/Manasa95307/LeetCode-Solutions_Manasa/tree/master/2130-maximum-twin-sum-of-a-linked-list) |
 ## Tree
 |  |
 | ------- |
@@ -72,4 +74,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0147-insertion-sort-list](https://github.com/Manasa95307/LeetCode-Solutions_Manasa/tree/master/0147-insertion-sort-list) |
+## Two Pointers
+|  |
+| ------- |
+| [2130-maximum-twin-sum-of-a-linked-list](https://github.com/Manasa95307/LeetCode-Solutions_Manasa/tree/master/2130-maximum-twin-sum-of-a-linked-list) |
 <!---LeetCode Topics End-->
