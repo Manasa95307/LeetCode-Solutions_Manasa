@@ -15,12 +15,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0147-insertion-sort-list](https://github.com/Manasa95307/LeetCode-Solutions_Manasa/tree/master/0147-insertion-sort-list) |
 | [0328-odd-even-linked-list](https://github.com/Manasa95307/LeetCode-Solutions_Manasa/tree/master/0328-odd-even-linked-list) |
 | [0622-design-circular-queue](https://github.com/Manasa95307/LeetCode-Solutions_Manasa/tree/master/0622-design-circular-queue) |
+| [1797-design-authentication-manager](https://github.com/Manasa95307/LeetCode-Solutions_Manasa/tree/master/1797-design-authentication-manager) |
 | [2130-maximum-twin-sum-of-a-linked-list](https://github.com/Manasa95307/LeetCode-Solutions_Manasa/tree/master/2130-maximum-twin-sum-of-a-linked-list) |
 ## Design
 |  |
 | ------- |
 | [0341-flatten-nested-list-iterator](https://github.com/Manasa95307/LeetCode-Solutions_Manasa/tree/master/0341-flatten-nested-list-iterator) |
 | [0622-design-circular-queue](https://github.com/Manasa95307/LeetCode-Solutions_Manasa/tree/master/0622-design-circular-queue) |
+| [1797-design-authentication-manager](https://github.com/Manasa95307/LeetCode-Solutions_Manasa/tree/master/1797-design-authentication-manager) |
 ## Queue
 |  |
 | ------- |
@@ -31,6 +33,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0387-first-unique-character-in-a-string](https://github.com/Manasa95307/LeetCode-Solutions_Manasa/tree/master/0387-first-unique-character-in-a-string) |
+| [1797-design-authentication-manager](https://github.com/Manasa95307/LeetCode-Solutions_Manasa/tree/master/1797-design-authentication-manager) |
 ## String
 |  |
 | ------- |
@@ -78,4 +81,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2130-maximum-twin-sum-of-a-linked-list](https://github.com/Manasa95307/LeetCode-Solutions_Manasa/tree/master/2130-maximum-twin-sum-of-a-linked-list) |
+## Doubly-Linked List
+|  |
+| ------- |
+| [1797-design-authentication-manager](https://github.com/Manasa95307/LeetCode-Solutions_Manasa/tree/master/1797-design-authentication-manager) |
 <!---LeetCode Topics End-->
